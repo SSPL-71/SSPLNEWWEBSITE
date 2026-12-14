@@ -1,87 +1,119 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>ThetaSign – Android PDF Digital Signing with USB DSC Token | SSPL</title>
 
-<meta name="description"
-content="ThetaSign enables professionals to digitally sign PDF documents on Android using USB Digital Signature Certificate (DSC) tokens. Secure, mobile and trusted PDF signing by SSPL.">
-<meta name="keywords" content="ThetaSign, digital signature app, Android app sign pdf using usb dsc token, Android DSC signing, USB DSC token, PDF digital signing, digital signature certificate, PKCS11 Android, OTG DSC token, Batch pdf signing, PDF signer Android, DSC token app, secure PDF signing, SS Services, SSPL, Sarvasiddhanta Services Private Limited">
-  <meta name="author" content="Sarvasiddhanta Services Private Limited">
+  <!-- SEO META DATA -->
+  <meta name="description"
+    content="ThetaSign is an Android PDF digital signing application that enables professionals to digitally sign PDF documents using USB Digital Signature Certificate (DSC) tokens through OTG connectivity. Developed by Sarvasiddhanta Services Private Limited (SSPL).">
 
+  <meta name="keywords"
+    content="ThetaSign, digital signature app, Android PDF signing, USB DSC token, Android DSC signing, OTG DSC token, PKCS11 Android, PDF digital signing, batch PDF signing, digital signature certificate, secure PDF signing, SS Services, SSPL, Sarvasiddhanta Services Private Limited">
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "@id": "https://ss-services.co.in/thetasign",
-  "name": "ThetaSign",
-  "url": "https://ss-services.co.in/thetasign",
-  "description": "ThetaSign enables professionals to digitally sign PDF documents on Android using USB Digital Signature Certificate (DSC) tokens. Secure, mobile and trusted PDF signing by SSPL.",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Android",
-  "featureList": [
-    "USB DSC Token Support",
-    "OTG Connectivity",
-    "PKCS#11 Token Integration",
-    "Secure PIN Authentication",
-    "PDF Digital Signing",
-    "Visible Signature Appearance",
-    "Local Document Processing",
-    "Offline Signing Support",
-    "No Cloud Upload Required",
-    "Adobe-Compatible Digital Signatures"
-  ],
-  "offers": {
-    "@type": "Offer",
-    "price": "100",
-    "priceCurrency": "INR"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Sarvasiddhanta Services Private Limited",
-    "alternateName": "SSPL",
-    "url": "https://ss-services.co.in"
-  }
-}
-</script>
+  <meta name="author"
+    content="Sarvasiddhanta Services Private Limited">
 
-<script>
-document.addEventListener("DOMContentLoaded", () => {
+  <meta name="robots" content="index, follow">
 
-    // Door animation
-    setTimeout(() => {
-        document.querySelector(".left-door").style.transform = "rotateY(-90deg)";
-        document.querySelector(".right-door").style.transform = "rotateY(90deg)";
-        document.querySelector(".brand").style.opacity = 1;
-    }, 400);
+  <link rel="canonical"
+    href="https://www.ss-services.co.in/thetasign">
 
-    // Video toggle
-    const btn = document.getElementById("toggleVideoBtn");
-    const container = document.getElementById("introVideoContainer");
+  <link rel="icon"
+    href="https://ss-services.co.in/favicon.ico"
+    type="image/x-icon">
 
-    if (btn && container) {
-        btn.addEventListener("click", () => {
+  <!-- OPEN GRAPH -->
+  <meta property="og:type" content="website">
+  <meta property="og:title"
+    content="ThetaSign – Android PDF Digital Signing with USB DSC Tokens">
+  <meta property="og:description"
+    content="Digitally sign PDF documents on Android using USB Digital Signature Certificate tokens and OTG connectivity. Developed by Sarvasiddhanta Services Private Limited.">
+  <meta property="og:url"
+    content="https://www.ss-services.co.in/thetasign">
+  <meta property="og:site_name"
+    content="Sarvasiddhanta Services Private Limited">
 
-            if (container.style.display === "none" || container.style.display === "") {
-                container.style.display = "block";
-                btn.innerHTML = "▼ Hide Quick Start Video";
-            } else {
-                container.style.display = "none";
-                btn.innerHTML = "▶ ThetaSign - Watch the 90 Sec Video";
-            }
+  <!-- TWITTER / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title"
+    content="ThetaSign – Android PDF Digital Signing">
+  <meta name="twitter:description"
+    content="Android PDF digital signing using USB DSC tokens. Developed by SSPL.">
 
-        });
+  <!-- STRUCTURED DATA: THETASIGN APPLICATION -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "@id": "https://www.ss-services.co.in/thetasign#application",
+    "name": "ThetaSign",
+    "url": "https://www.ss-services.co.in/thetasign",
+    "description": "ThetaSign is an Android application developed by Sarvasiddhanta Services Private Limited that enables professionals to digitally sign PDF documents using USB Digital Signature Certificate (DSC) tokens through OTG connectivity.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Android",
+    "featureList": [
+      "USB Digital Signature Certificate (DSC) Token Support",
+      "USB OTG Connectivity",
+      "PKCS#11 Token Integration",
+      "Secure PIN Authentication",
+      "PDF Digital Signing",
+      "Visible PDF Signature Appearance",
+      "Batch PDF Signing",
+      "Local Document Processing",
+      "Offline Signing Support"
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.ss-services.co.in/#organization",
+      "name": "Sarvasiddhanta Services Private Limited",
+      "alternateName": "SSPL",
+      "url": "https://www.ss-services.co.in/"
+    },
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.thetasign",
+    "video": {
+      "@type": "VideoObject",
+      "name": "ThetaSign Demo Video",
+      "description": "A demonstration of ThetaSign Android PDF digital signing.",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/G6xbC4J5M7E"
     }
+  }
+  </script>
 
-});
+  <!-- EXISTING PAGE SCRIPT -->
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
 
-</script>
+      // Door animation
+      setTimeout(() => {
+          document.querySelector(".left-door").style.transform = "rotateY(-90deg)";
+          document.querySelector(".right-door").style.transform = "rotateY(90deg)";
+          document.querySelector(".brand").style.opacity = 1;
+      }, 400);
 
+      // Video toggle
+      const btn = document.getElementById("toggleVideoBtn");
+      const container = document.getElementById("introVideoContainer");
 
-  <link rel="icon" href="https://ss-services.co.in/favicon.ico" type="image/x-icon">
-  <link rel="canonical" href="https://www.ss-services.co.in/thetasign">
+      if (btn && container) {
+          btn.addEventListener("click", () => {
+
+              if (container.style.display === "none" || container.style.display === "") {
+                  container.style.display = "block";
+                  btn.innerHTML = "▼ Hide Quick Start Video";
+              } else {
+                  container.style.display = "none";
+                  btn.innerHTML = "▶ ThetaSign - Watch the 90 Sec Video";
+              }
+
+          });
+      }
+
+  });
+  </script>
 
   <style>
     :root {
@@ -92,46 +124,46 @@ document.addEventListener("DOMContentLoaded", () => {
       --max-width: 900px;
     }
 
-body {
-    margin: 0;
-    font-family: system-ui, sans-serif;
-    background:
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background:
         radial-gradient(circle at top,
         #dbeafe 0%,
         #eff6ff 35%,
         #f8fafc 100%);
-    color: var(--text-dark);
-    overflow-x: hidden;
-}
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
 
-    /* REDUCED DOOR HEIGHT + FIXED POSITION */
-.door-container {
-    width: 100%;
-    height: 22vh;
-    position: fixed;
-    top: 0;
-    left: 0;
-    background: linear-gradient(
+    /* DOOR ANIMATION */
+    .door-container {
+      width: 100%;
+      height: 22vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background: linear-gradient(
         135deg,
         #0f172a 0%,
         #1e3a8a 50%,
         #2563eb 100%
-    );
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 1000;
-}
+      );
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
 
     .door {
       position: absolute;
       width: 50%;
       height: 100%;
-          background: linear-gradient(
+      background: linear-gradient(
         180deg,
         #2563eb,
         #1d4ed8
-    );
+      );
       transition: transform 1.5s ease-in-out;
       display: flex;
       justify-content: center;
@@ -141,8 +173,15 @@ body {
       font-weight: bold;
     }
 
-    .left-door { transform-origin: left; left: 0; }
-    .right-door { transform-origin: right; right: 0; }
+    .left-door {
+      transform-origin: left;
+      left: 0;
+    }
+
+    .right-door {
+      transform-origin: right;
+      right: 0;
+    }
 
     .brand {
       position: absolute;
@@ -157,10 +196,10 @@ body {
       margin-bottom: 6px;
     }
 
-    /* NEW FIXED BACK LINK BELOW DOOR REVEAL */
+    /* STICKY NAVIGATION */
     .sticky-nav {
       position: fixed;
-      top: 22vh; /* aligned right under doors */
+      top: 22vh;
       width: 100%;
       text-align: center;
       background: #ffffff;
@@ -226,89 +265,145 @@ body {
     }
 
     @media(max-width:600px) {
-      .brand img { height: 40px; }
-      .brand h1 { font-size: 4vw; }
+      .brand img {
+        height: 40px;
+      }
+
+      .brand h1 {
+        font-size: 4vw;
+      }
     }
 
+    .company-credit {
+      margin-top: 12px;
+      margin-bottom: 22px;
+      color: #cbd5e1;
+      font-size: 15px;
+      line-height: 1.4;
+      font-style: italic;
+    }
 
+    .tagline {
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      font-size: 20px;
+      margin-top: 0;
+    }
 
-.company-credit{
-    margin-top:12px;
-    margin-bottom:22px;
-    color:#cbd5e1;
-    font-size:15px;
-    line-height:1.4;
-    font-style:italic;
-}
+    /* YOUTUBE SHORT */
+    .short-video {
+      max-width: 400px;
+      margin: 30px auto;
+    }
 
-.tagline{
-    color:#94a3b8;
-    text-transform:uppercase;
-    letter-spacing:5px;
-    font-size:20px;
-    margin-top:0;
-}
+    .short-video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+      border-radius: 16px;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+    }
+
+    .short-video-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .short-video p {
+      text-align: center;
+      color: #64748b;
+      font-size: 14px;
+    }
 
   </style>
-
 
 </head>
 
 <body>
 
-  <!-- Door Reveal -->
+  <!-- DOOR REVEAL -->
   <section class="door-container">
+
     <div class="door left-door">SS</div>
     <div class="door right-door">PL</div>
+
     <div class="brand">
-      <img src="{{ url_for('static', filename='new_logo.jpg') }}" alt="SSPL">
+      <img
+        src="{{ url_for('static', filename='new_logo.jpg') }}"
+        alt="SSPL"
+      >
+
       <div class="company-name">
-    SARVASIDDHANTA SERVICES PRIVATE LIMITED
-</div>
+        SARVASIDDHANTA SERVICES PRIVATE LIMITED
+      </div>
     </div>
+
   </section>
 
-  <!-- Sticky Navigation -->
+  <!-- STICKY NAVIGATION -->
   <div class="sticky-nav">
     <a href="https://ss-services.co.in">← Home Page</a>
   </div>
 
-  <!-- Scrollable Content -->
+  <!-- MAIN CONTENT -->
   <div class="content-area">
+
     <div class="container">
 
-<img src="{{ url_for('static', filename='ThetaSign.png') }}"
-     style="max-height:90px"
-     alt="ThetaSign">
+      <img
+        src="{{ url_for('static', filename='ThetaSign.png') }}"
+        style="max-height:90px"
+        alt="ThetaSign"
+      >
 
-<h1>ThetaSign</h1>
+      <h1>ThetaSign</h1>
 
-<h2>Android PDF Digital Signing with USB DSC Tokens</h2>
+      <h2>Android PDF Digital Signing with USB DSC Tokens</h2>
 
-<p><strong>Developed by SSPL</strong></p>
-<p><i><strong>Android PDF Signing on the go</strong></i></p>
+      <p><strong>Developed by SSPL</strong></p>
 
-<a href="https://peerpush.com/p/thetasign"
-  target="_blank"
-  rel="noopener"
->
-  <img
-    src="https://peerpush.com/p/thetasign/badge.png"
-    alt="ThetaSign on PeerPush"
-    width="230"
-    height="65"
-    loading="lazy"
-    style="width: 230px; height: auto;"
-  />
-</a>
-     
-<!-- ThetaSign Intro Video -->
-<div class="box" style="max-width:700px;margin:30px auto;">
+      <p>
+        <i><strong>Android PDF Signing on the go</strong></i>
+      </p>
 
-    <button
-        id="toggleVideoBtn"
-        type="button"
-        style="
+      <p>
+        ThetaSign enables professionals to digitally sign PDF documents
+        on Android devices using USB Digital Signature Certificate (DSC)
+        tokens through OTG connectivity.
+      </p>
+
+      <p>
+        Developed by Sarvasiddhanta Services Private Limited (SSPL),
+        ThetaSign brings mobile PDF digital signing capabilities to
+        professionals who use hardware-based digital signature tokens.
+      </p>
+
+      <!-- PEERPUSH BADGE -->
+      <a
+        href="https://peerpush.com/p/thetasign"
+        target="_blank"
+        rel="noopener"
+      >
+        <img
+          src="https://peerpush.com/p/thetasign/badge.png"
+          alt="ThetaSign on PeerPush"
+          width="230"
+          height="65"
+          loading="lazy"
+          style="width:230px;height:auto;"
+        >
+      </a>
+
+      <!-- THETASIGN INTRO VIDEO -->
+      <div class="box" style="max-width:700px;margin:30px auto;">
+
+        <button
+          id="toggleVideoBtn"
+          type="button"
+          style="
             width:100%;
             padding:14px;
             border:none;
@@ -318,50 +413,84 @@ body {
             font-size:16px;
             font-weight:600;
             cursor:pointer;
-        ">
-        ▶ ThetaSign- Watch the 90 Sec Video
-    </button>
+          "
+        >
+          ▶ ThetaSign - Watch the 90 Sec Video
+        </button>
 
-    <div
-        id="introVideoContainer"
-        style="
+        <div
+          id="introVideoContainer"
+          style="
             display:none;
             margin-top:20px;
             text-align:center;
-        ">
+          "
+        >
 
-<div style="aspect-ratio:16/9;max-width:800px;margin:auto;">
-    <iframe
-        src="https://www.youtube-nocookie.com/embed/G6xbC4J5M7E"
-        title="ThetaSign Demo Video"
-        style="
-            width:100%;
-            height:100%;
-            border:0;
-            border-radius:12px;
-        "
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen>
-    </iframe>
-</div>
+          <div style="aspect-ratio:16/9;max-width:800px;margin:auto;">
+
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/G6xbC4J5M7E"
+              title="ThetaSign Demo Video"
+              style="
+                width:100%;
+                height:100%;
+                border:0;
+                border-radius:12px;
+              "
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- THETASIGN YOUTUBE SHORT -->
+      <section class="short-video">
+
+        <h2>Discover ThetaSign</h2>
+
+        <div class="short-video-frame">
+
+          <iframe
+            src="https://www.youtube.com/embed/UXaQ8_yxgnc"
+            title="ThetaSign – Android PDF Digital Signing with USB DSC Tokens"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+
+        </div>
+
+        <p>
+          ThetaSign – Android PDF Digital Signing with USB DSC Tokens
+        </p>
+
+      </section>
+
+      <!-- GOOGLE PLAY DOWNLOAD -->
+      <a
+        href="https://play.google.com/store/apps/details?id=com.thetasign"
+        class="button-link"
+        style="background:#1976D2;cursor:pointer;"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Download on Google Play
+      </a>
 
     </div>
 
-</div>
-
-
-<a href="https://play.google.com/store/apps/details?id=com.thetasign"
-   class="button-link"
-   style="background:#1976D2;cursor:pointer;"
-   target="_blank"
-   rel="noopener noreferrer">
-    Download on Google Play
-</a>
-    </div>
   </div>
 
+  <!-- FOOTER -->
   <footer>
-    © 2026 Sarvasiddhanta Services Private Limited (SSPL). All rights reserved.
+    © 2026 Sarvasiddhanta Services Private Limited (SSPL).
+    All rights reserved.
   </footer>
 
 </body>
