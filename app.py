@@ -39,6 +39,10 @@ def about():
 def snapit2pdf():
     return render_template('snapit2pdf/index.html')
 
+@app.route('/theta')
+def theta():
+    return render_template('theta/index.html')
+
 @app.route('/thetasign')
 def thetasign():
     return render_template('thetasign/index.html')
