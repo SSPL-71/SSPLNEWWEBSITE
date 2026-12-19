@@ -1,0 +1,785 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Theta – Insurance Claims Investigation Management Platform | SSPL</title>
+
+  <meta name="description"
+    content="Theta is an insurance claims operations and investigation management platform by Sarvasiddhanta Services Private Limited. Manage motor OD investigations, death claims, digital footprint searches, investigators, documents and reporting.">
+
+  <meta name="keywords"
+    content="Theta, insurance claims investigation software, insurance investigation management, motor OD investigation, death claim investigation, digital footprint search, investigator management, claims workflow, TAT monitoring, SSPL, Sarvasiddhanta Services">
+
+  <meta name="author"
+    content="Sarvasiddhanta Services Private Limited">
+
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical"
+    href="https://www.ss-services.co.in/theta/">
+
+  <link rel="icon"
+    href="https://ss-services.co.in/favicon.ico"
+    type="image/x-icon">
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:type" content="website">
+  <meta property="og:title"
+    content="Theta – Investigations Reimagined">
+  <meta property="og:description"
+    content="A unified insurance claims operations and investigation management platform developed by SSPL.">
+  <meta property="og:url"
+    content="https://www.ss-services.co.in/theta/">
+  <meta property="og:site_name"
+    content="Sarvasiddhanta Services Private Limited">
+
+  <!-- TWITTER / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title"
+    content="Theta – Investigations Reimagined">
+  <meta name="twitter:description"
+    content="Insurance claims investigation management, digital footprint searches, investigator coordination and reporting with Theta.">
+
+  <!-- STRUCTURED DATA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://www.ss-services.co.in/theta/#application",
+    "name": "Theta",
+    "url": "https://www.ss-services.co.in/theta/",
+    "description": "Theta is an insurance claims operations and investigation management platform developed by Sarvasiddhanta Services Private Limited.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "featureList": [
+      "Motor OD Investigations",
+      "Death Claim Operations",
+      "Digital Footprint Search",
+      "Investigator Management",
+      "Document Management",
+      "Workflow and TAT Monitoring",
+      "Case Tracking",
+      "Investigation Report Generation",
+      "Google Drive Integration"
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://www.ss-services.co.in/#organization",
+      "name": "Sarvasiddhanta Services Private Limited",
+      "alternateName": "SSPL",
+      "url": "https://www.ss-services.co.in/"
+    }
+  }
+  </script>
+
+  <style>
+
+    :root {
+      --primary: #0369a1;
+      --primary-dark: #075985;
+      --bg-light: #f8fafc;
+      --text-dark: #1e293b;
+      --text-muted: #64748b;
+      --radius: 16px;
+      --max-width: 1150px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+
+    header {
+      background: linear-gradient(
+        135deg,
+        #0f172a 0%,
+        #075985 55%,
+        #0284c7 100%
+      );
+      color: white;
+      padding: 20px 6%;
+    }
+
+    .header-inner {
+      max-width: var(--max-width);
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .company-name {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .header-link {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .header-link:hover {
+      text-decoration: underline;
+    }
+
+    /* HERO */
+
+    .hero {
+      background: linear-gradient(
+        135deg,
+        #e0f2fe 0%,
+        #f8fafc 55%,
+        #dbeafe 100%
+      );
+      border-bottom: 1px solid #dbeafe;
+    }
+
+    .hero-inner {
+      max-width: var(--max-width);
+      margin: auto;
+      padding: 90px 30px 100px;
+    }
+
+    .eyebrow {
+      color: var(--primary);
+      text-transform: uppercase;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 64px);
+      line-height: 1.12;
+      margin: 20px 0;
+      color: #0f172a;
+    }
+
+    .hero-description {
+      max-width: 760px;
+      font-size: 20px;
+      line-height: 1.8;
+      color: #475569;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 26px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.2s ease;
+    }
+
+    .button-primary {
+      background: var(--primary);
+      color: white;
+    }
+
+    .button-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .button-secondary {
+      background: white;
+      color: var(--primary);
+      border: 1px solid #bae6fd;
+    }
+
+    .button-secondary:hover {
+      background: #f0f9ff;
+    }
+
+    /* COMMON SECTIONS */
+
+    .section {
+      max-width: var(--max-width);
+      margin: auto;
+      padding: 75px 30px;
+    }
+
+    .section-heading {
+      font-size: 34px;
+      line-height: 1.25;
+      margin: 12px 0 22px;
+      color: #0f172a;
+    }
+
+    .section-description {
+      max-width: 850px;
+      color: var(--text-muted);
+      font-size: 16px;
+      line-height: 1.9;
+    }
+
+    /* WHAT IS THETA */
+
+    .about-section {
+      background: white;
+    }
+
+    .about-content {
+      max-width: 900px;
+    }
+
+    .about-content p {
+      color: #475569;
+      font-size: 17px;
+      line-height: 1.9;
+      margin-top: 20px;
+    }
+
+    /* FEATURES */
+
+    .features-section {
+      background: #f8fafc;
+      border-top: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .feature-card {
+      background: white;
+      border: 1px solid #dbeafe;
+      border-radius: var(--radius);
+      padding: 28px;
+      transition: 0.25s ease;
+    }
+
+    .feature-card:hover {
+      border-color: #7dd3fc;
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.07);
+    }
+
+    .feature-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #e0f2fe;
+      color: #0369a1;
+      border-radius: 9px;
+      padding: 8px 13px;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .feature-card h3 {
+      font-size: 20px;
+      margin: 20px 0 12px;
+      color: #0f172a;
+    }
+
+    .feature-card p {
+      color: var(--text-muted);
+      font-size: 14px;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 22px;
+    }
+
+    .tag {
+      background: #f0f9ff;
+      color: #0369a1;
+      border: 1px solid #e0f2fe;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+    }
+
+    /* CLOSING SECTION */
+
+    .closing-section {
+      padding-top: 75px;
+      padding-bottom: 75px;
+    }
+
+    .closing-box {
+      background: linear-gradient(
+        110deg,
+        #075985,
+        #0284c7
+      );
+      color: white;
+      border-radius: 24px;
+      padding: 55px;
+    }
+
+    .closing-box .eyebrow {
+      color: #bae6fd;
+    }
+
+    .closing-box h2 {
+      font-size: 36px;
+      line-height: 1.25;
+      margin: 18px 0;
+    }
+
+    .closing-box p {
+      max-width: 760px;
+      color: #e0f2fe;
+      line-height: 1.9;
+      font-size: 16px;
+    }
+
+    .closing-box .button {
+      margin-top: 20px;
+      background: white;
+      color: #075985;
+    }
+
+    .closing-box .button:hover {
+      background: #e0f2fe;
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 13px;
+    }
+
+    footer p {
+      margin: 5px;
+    }
+
+    footer a {
+      color: #7dd3fc;
+      text-decoration: none;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 900px) {
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+
+      .header-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-inner {
+        padding: 65px 22px 75px;
+      }
+
+      .hero-description {
+        font-size: 17px;
+      }
+
+      .section {
+        padding: 55px 22px;
+      }
+
+      .section-heading {
+        font-size: 28px;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .closing-box {
+        padding: 35px 24px;
+      }
+
+      .closing-box h2 {
+        font-size: 29px;
+      }
+
+      .button {
+        text-align: center;
+      }
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+    <div class="header-inner">
+
+      <div class="company-name">
+        SARVASIDDHANTA SERVICES PRIVATE LIMITED
+      </div>
+
+      <a
+        href="https://www.ss-services.co.in/"
+        class="header-link"
+      >
+        ← SSPL Home
+      </a>
+
+    </div>
+  </header>
+
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <div class="hero-inner">
+
+      <div class="eyebrow">
+        An SSPL Technology Platform
+      </div>
+
+      <h1>Theta – Investigations Reimagined</h1>
+
+      <p class="hero-description">
+        A unified insurance claims operations and investigation
+        management platform, bringing investigation workflows,
+        field operations, digital capabilities and reporting
+        together.
+      </p>
+
+      <div class="hero-buttons">
+
+        <a
+          href="https://theta.ss-services.co.in/"
+          class="button button-primary"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Go to Theta App →
+        </a>
+
+        <a
+          href="#theta-features"
+          class="button button-secondary"
+        >
+          Explore Platform Features
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- WHAT IS THETA -->
+
+  <section class="about-section">
+
+    <div class="section about-content">
+
+      <div class="eyebrow">
+        About the Platform
+      </div>
+
+      <h2 class="section-heading">
+        What is Theta?
+      </h2>
+
+      <p>
+        Theta is an insurance claims operations and investigation
+        management platform developed by Sarvasiddhanta Services
+        Private Limited (SSPL).
+      </p>
+
+      <p>
+        Designed for the insurance industry, Theta supports motor
+        own-damage (OD) investigations, death claim operations,
+        field investigator management, digital footprint searches,
+        case tracking, workflow automation and turnaround time
+        (TAT) monitoring.
+      </p>
+
+      <p>
+        By bringing investigation workflows, field operations and
+        reporting processes together in one platform, Theta helps
+        investigation teams manage cases, monitor progress and
+        streamline claims investigation operations.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- PLATFORM FEATURES -->
+
+  <section class="features-section" id="theta-features">
+
+    <div class="section">
+
+      <div class="eyebrow">
+        Platform Capabilities
+      </div>
+
+      <h2 class="section-heading">
+        A Complete Investigation Workflow
+      </h2>
+
+      <p class="section-description">
+        From case allocation and field investigation to digital
+        searches, documentation and reporting, Theta brings
+        essential investigation operations into one platform.
+      </p>
+
+
+      <div class="features-grid">
+
+
+        <!-- FEATURE 1 -->
+
+        <div class="feature-card">
+
+          <span class="feature-number">01</span>
+
+          <h3>Motor OD Investigations</h3>
+
+          <p>
+            Manage motor own-damage investigations through a
+            structured workflow covering case intake, investigator
+            updates, documentation and report generation.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Motor Claims</span>
+            <span class="tag">Accident Investigation</span>
+            <span class="tag">Case Tracking</span>
+          </div>
+
+        </div>
+
+
+        <!-- FEATURE 2 -->
+
+        <div class="feature-card">
+
+          <span class="feature-number">02</span>
+
+          <h3>Death Claim Operations</h3>
+
+          <p>
+            Organise death claim investigation assignments, field
+            enquiries, investigator updates and reporting through
+            a centralised platform.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Life Insurance</span>
+            <span class="tag">Death Claims</span>
+            <span class="tag">Field Investigation</span>
+          </div>
+
+        </div>
+
+
+        <!-- FEATURE 3 -->
+
+        <div class="feature-card">
+
+          <span class="feature-number">03</span>
+
+          <h3>Digital Footprint Search</h3>
+
+          <p>
+            Assist investigators in searching publicly available
+            digital information, including relevant news and social
+            media leads, to support independent verification of
+            reported motor accidents.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Digital Footprint</span>
+            <span class="tag">Accident Verification</span>
+            <span class="tag">Open Sources</span>
+          </div>
+
+        </div>
+
+
+        <!-- FEATURE 4 -->
+
+        <div class="feature-card">
+
+          <span class="feature-number">04</span>
+
+          <h3>Investigator Management</h3>
+
+          <p>
+            Coordinate investigation assignments, field investigator
+            updates and case progress through a unified operational
+            interface.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Field Operations</span>
+            <span class="tag">Investigator Updates</span>
+            <span class="tag">Monitoring</span>
+          </div>
+
+        </div>
+
+
+        <!-- FEATURE 5 -->
+
+        <div class="feature-card">
+
+          <span class="feature-number">05</span>
+
+          <h3>Document Management</h3>
+
+          <p>
+            Manage investigation documents, supporting records and
+            reports, with Google Drive integration for document
+            storage and access.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Document Management</span>
+            <span class="tag">Google Drive</span>
+            <span class="tag">Reporting</span>
+          </div>
+
+        </div>
+
+
+        <!-- FEATURE 6 -->
+
+        <div class="feature-card">
+
+          <span class="feature-number">06</span>
+
+          <h3>Workflow and TAT Monitoring</h3>
+
+          <p>
+            Follow the investigation lifecycle from case intake
+            through investigator updates, report generation,
+            invoicing and payment, with visibility into turnaround
+            time.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Workflow Automation</span>
+            <span class="tag">TAT Monitoring</span>
+            <span class="tag">Claims Operations</span>
+          </div>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CLOSING SECTION -->
+
+  <section class="closing-section">
+
+    <div class="section" style="padding-top:0;padding-bottom:0;">
+
+      <div class="closing-box">
+
+        <div class="eyebrow">
+          The Future of Investigation Operations
+        </div>
+
+        <h2>
+          Bringing Technology and Investigations Together
+        </h2>
+
+        <p>
+          Theta combines investigation workflows, digital
+          capabilities and operational visibility to support
+          the evolving requirements of the insurance industry.
+        </p>
+
+        <a
+          href="https://theta.ss-services.co.in/"
+          class="button"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Go to Theta App →
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      © 2026 Sarvasiddhanta Services Private Limited (SSPL).
+      All rights reserved.
+    </p>
+
+    <p>
+      Theta – Investigations Reimagined
+    </p>
+
+    <p>
+      <a href="https://www.ss-services.co.in/">
+        www.ss-services.co.in
+      </a>
+    </p>
+
+  </footer>
+
+</body>
+</html>
